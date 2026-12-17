@@ -1,0 +1,16 @@
+6d3b77f294a95ad2bb592a87da89201d
+::res://::1797511002
+Main.gd::GDScript::6941337546876992109::1797510853::0::1::::<>Node2D<><>0<>0<><>::
+Main.tscn::PackedScene::-1::1797506648::0::1::::<><><>0<>0<><>::res://Main.gd
+README.txt::TextFile::-1::1797506806::0::1::::<><><>0<>0<><>::
+::res://assets/::1797506648
+cave_backdrop.png::CompressedTexture2D::7536897767474045615::1797506648::1797511002::1::::<><><>0<>0<>06854d29e2237300e608cd55f556fd25<>res://.godot/imported/cave_backdrop.png-7134b7c49c0cb225fd967f011e84e9a3.ctex::
+gold.png::CompressedTexture2D::9211653647275508208::1797506648::1797511002::1::::<><><>0<>0<>03d79089baf838ab32610e2a6fa001c7<>res://.godot/imported/gold.png-09fb73619791e1dbcf26d16d5d0f2d20.ctex::
+guard.png::CompressedTexture2D::5004303386496197260::1797506648::1797511002::1::::<><><>0<>0<>683b5afe4735d152b448e1a00e3076f4<>res://.godot/imported/guard.png-75d5c74613a4f44e8538431608437586.ctex::
+hero.png::CompressedTexture2D::812515502988371039::1797506648::1797511002::1::::<><><>0<>0<>10808f173c1f28dd8bb54903dbffb13a<>res://.godot/imported/hero.png-759bf137fa5d721f69508afe2b2c2208.ctex::
+ladder.png::CompressedTexture2D::584312931187756740::1797506648::1797511002::1::::<><><>0<>0<>0fdc9b9af388540a4aa771eff1ea580f<>res://.godot/imported/ladder.png-064681bdb228102c93278243ce997c3a.ctex::
+ledge.png::CompressedTexture2D::3147888976852098782::1797506648::1797511002::1::::<><><>0<>0<>f63a0e03df17d5b425658f388c4b7631<>res://.godot/imported/ledge.png-2901a60c910bd3ee87fa1d39befa6050.ctex::
+ledge_small.png::CompressedTexture2D::4705517399133509934::1797506648::1797511002::1::::<><><>0<>0<>94e8d009101e98a6ca1b77e2e523b057<>res://.godot/imported/ledge_small.png-91264467f0c85d70210d7fee2d641369.ctex::
+metal.png::CompressedTexture2D::2547222868728381892::1797506648::1797511002::1::::<><><>0<>0<>e4f9c76151a1265c2f02e68866ae3430<>res://.godot/imported/metal.png-e9fa04987e64c74b735b94a2b3ba789b.ctex::
+nugget.png::CompressedTexture2D::3908138501940685028::1797506648::1797511002::1::::<><><>0<>0<>f35a04c3683b406804951088af5ec565<>res://.godot/imported/nugget.png-56cfdf477636b59edf37d97391e6559a.ctex::
+wall.png::CompressedTexture2D::3611890969763738461::1797506648::1797511002::1::::<><><>0<>0<>66547159441f410f889de49cfd40ebc0<>res://.godot/imported/wall.png-6b1d64fa3ea5498e75707962a9c3b56c.ctex::
